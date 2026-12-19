@@ -1,5 +1,11 @@
 # 🌾 Mill
 
+
+<!-- payhip-funnel -->
+> **▶ Get Mill ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/Qi8Tz?utm_source=github&utm_medium=readme&utm_campaign=mill) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 > *Media conversion, refined.*
 
 A modern Android media converter. Fast, private, offline. Zero cloud, zero accounts, zero tracking.
